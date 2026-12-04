@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quiénes somos? - LEAA A.C.</title>
+
+
+    <!-- Enlace unificado para todas las páginas -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--referencia a la hoja de estilos-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            
+            <!-- Contenedor del Logo y botón de menú (Hamburguesa) -->
+            <div class="navbar-brand">
+                <a href="index.html">
+                    
+                    <img src="assets/img/Logo_LEAA.jpg" alt="Logotipo LEAA A.C." class="logo-img">
+                    
+                </a>
+                
+                
+            </div>
+
+            <!-- Botones de navegación superior -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Fondo gris oscuro cuando el menú está abierto -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+        <!-- Menú lateral oculto (Hamburgesa) -->
+        <div class="side-menu" id="side-menu">
+            <!-- Botón para cerrar -->
+            <button class="close-menu" id="close-menu">X</button>
+            
+            <ul class="side-nav-links">
+                <!-- Enlaces secundarios (Siempre visibles en la hamburguesa) -->
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="privacidad.html">Aviso de Privacidad</a></li>
+                
+                <!-- Enlaces principales (Solo aparecerán aquí en celulares) -->
+                <li class="mobile-only"><a href="eventos.html">Eventos</a></li>
+                <li class="mobile-only"><a href="contacto.html">Contacto</a></li>
+                <li class="mobile-only"><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+        </div>
+
+    </header>
+
+
+
+
+
+    
+    <!-- CONTENIDO PRINCIPAL: QUIÉNES SOMOS             -->
+    
+    <main class="quienes-somos-page">
+        
+        <!-- Encabezado de la página -->
+        <section class="qs-hero">
+            <h1>Nuestra Historia</h1>
+            <p>Conoce más sobre LEAA A.C., quiénes somos, de dónde venimos y hacia dónde vamos.</p>
+        </section>
+
+        <!-- Sección Misión y Visión (En dos columnas) -->
+        <section class="qs-mision-vision">
+            <div class="qs-tarjeta">
+                <h2>Nuestra Misión</h2>
+                <p>Impulsar el desarrollo humano y comunitario utilizando el diseño, la lectura, la edición, la comunicación y el arte...[SOLICITA ]</p>
+            </div>
+            
+            <div class="qs-tarjeta">
+                <h2>Nuestra Visión</h2>
+                <p>Ser un referente en la construcción de redes culturales comunitarias...[SOLICITA ]</p>
+            </div>
+        </section>
+
+        <!-- Sección Logotipos Institucionales / Aliados -->
+        <!-- Este es el requisito clave de tu entregable del 5 de Noviembre -->
+        <section class="qs-aliados">
+            <h2>Nuestros Aliados y Redes</h2>
+            <p>Trabajamos de la mano con diversas instituciones para amplificar nuestro impacto.</p>
+            
+            <div class="logos-contenedor">
+                <!-- Aquí puedes cambiar la ruta a tus logos reales después -->
+                <img src="assets/img/logoAliado1.png" alt="Aliado 1" class="logo-aliado">
+                <img src="assets/img/logoAliado2.png" alt="Aliado 2" class="logo-aliado">
+                <img src="assets/img/logoAliado3.png" alt="Aliado 3" class="logo-aliado">
+                <img src="assets/img/logoAliado4.png" alt="Aliado 4" class="logo-aliado">
+            </div>
+        </section>
+
+    </main>
+
+
+    
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <!-- Icono SVG de hamburguesa -->
+            <img src="assets/icons/menu.svg" alt="Menú" class="menu-icon">
+            </button>
+
+
+            <!-- --- FOOTER --- -->
+    <footer class="footer-section">
+        <div class="footer-social">
+            <h3>¡Síguenos y conoce más de nosotros!</h3>
+            
+            <!-- Contenedor para las redes sociales -->
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                    <img src="assets/icons/instragram.svg" alt="Instagram LEAA" class="social-icon">
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                    <img src="assets/icons/facebook.svg" alt="Facebook LEAA" class="social-icon">
+                </a>
+            </div>
+
+        <div class="footer-newsletter">
+            <p>O suscríbete a nuestro <a href="newsletter.html"><strong>NewsLetter</strong></a>
+        </div>
+
+
+
+        <div class="footer-legal">
+            <p>© 2026 LEAA A.C. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="#">Aviso de Privacidad</a>
+                <span>|</span>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

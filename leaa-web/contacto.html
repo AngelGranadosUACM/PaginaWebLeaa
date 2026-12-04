@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - LEAA A.C.</title>
+
+    <!-- 1. Enlaces a Google Fonts (COPIA ESTO DE TU INDEX) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- hoja de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            
+            <!-- Contenedor del Logo y botón de menú (Hamburguesa) -->
+            <div class="navbar-brand">
+                <a href="index.html">
+                    
+                    <img src="assets/img/Logo_LEAA.jpg" alt="Logotipo LEAA A.C." class="logo-img">
+                    
+                </a>
+                
+                
+            </div>
+
+            <!-- Botones de navegación superior -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Fondo gris oscuro cuando el menú está abierto -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+        <!-- Menú lateral oculto (Hamburgesa) -->
+        <div class="side-menu" id="side-menu">
+            <!-- Botón para cerrar -->
+            <button class="close-menu" id="close-menu">X</button>
+            
+            <ul class="side-nav-links">
+                <!-- Enlaces secundarios (Siempre visibles en la hamburguesa) -->
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="privacidad.html">Aviso de Privacidad</a></li>
+                
+                <!-- Enlaces principales (Solo aparecerán aquí en celulares) -->
+                <li class="mobile-only"><a href="eventos.html">Eventos</a></li>
+                <li class="mobile-only"><a href="contacto.html">Contacto</a></li>
+                <li class="mobile-only"><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+        </div>
+
+    </header>
+
+
+    
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <!-- Icono SVG de hamburguesa -->
+            <img src="assets/icons/menu.svg" alt="Menú" class="menu-icon">
+            </button>
+
+
+
+<main class="contacto-page">
+        <section class="contacto-contenedor">
+            <div class="contacto-info">
+                <h1>¡Ponte en contacto con nosotros!</h1>
+                <p>¿Tienes dudas sobre nuestros programas, quieres ser voluntario o te interesa colaborar? Escríbenos y transformemos el entorno juntos.</p>
+            </div>
+
+            <!-- Formulario de Contacto -->
+            <form id="formulario-contacto" class="form-leaa">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="mensaje">Tu mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+
+
+
+
+
+<!-- --- FOOTER --- -->
+    <footer class="footer-section">
+        <div class="footer-social">
+            <h3>¡Síguenos y conoce más de nosotros!</h3>
+            
+            <!-- Contenedor para las redes sociales -->
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                    <img src="assets/icons/instragram.svg" alt="Instagram LEAA" class="social-icon">
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                    <img src="assets/icons/facebook.svg" alt="Facebook LEAA" class="social-icon">
+                </a>
+            </div>
+
+        <div class="footer-newsletter">
+            <p>O suscríbete a nuestro <a href="newsletter.html"><strong>NewsLetter</strong></a>
+        </div>
+
+
+
+        <div class="footer-legal">
+            <p>© 2026 LEAA A.C. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="#">Aviso de Privacidad</a>
+                <span>|</span>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+    <script src="js/app.js"></script>
+</body>
+</html>

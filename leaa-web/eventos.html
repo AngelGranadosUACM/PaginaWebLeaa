@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - LEAA A.C.</title>
+
+
+
+    <!-- Enlace unificado para todas las páginas -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--referencia a la hoja de estilos-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            
+            <!-- Contenedor del Logo y botón de menú (Hamburguesa) -->
+            <div class="navbar-brand">
+                <a href="index.html">
+                    
+                    <img src="assets/img/Logo_LEAA.jpg" alt="Logotipo LEAA A.C." class="logo-img">
+                    
+                </a>
+                
+                
+            </div>
+
+            <!-- Botones de navegación superior -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Fondo gris oscuro cuando el menú está abierto -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+        <!-- Menú lateral oculto (Hamburgesa) -->
+        <div class="side-menu" id="side-menu">
+            <!-- Botón para cerrar -->
+            <button class="close-menu" id="close-menu">X</button>
+            
+            <ul class="side-nav-links">
+                <!-- Enlaces secundarios (Siempre visibles en la hamburguesa) -->
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="privacidad.html">Aviso de Privacidad</a></li>
+                
+                <!-- Enlaces principales (Solo aparecerán aquí en celulares) -->
+                <li class="mobile-only"><a href="eventos.html">Eventos</a></li>
+                <li class="mobile-only"><a href="contacto.html">Contacto</a></li>
+                <li class="mobile-only"><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+        </div>
+
+    </header>
+
+
+
+
+<main class="eventos-page">
+    <section class="eventos-header">
+        <h1>Eventos y Convocatorias</h1>
+        <p>Participa en nuestros talleres, círculos de lectura, exposiciones y encuentros culturales abiertos a la comunidad.</p>
+    </section>
+
+    <!-- Cuadrícula de tarjetas reciclada de la estructura de Programas -->
+    <section class="eventos-grid">
+
+
+
+
+
+        <!-- Tarjeta de Evento 1 -->
+        <article class="evento-card">
+            <div class="evento-img-wrapper">
+                <img src="assets/img/Programa1.jpg" alt="Flyer">
+                <span class="evento-badge">Próximo</span>
+            </div>
+            <div class="evento-body">
+                <div class="evento-meta">
+                    <span> 28 Nov 2026</span>
+                    <span> 11:00 hrs</span>
+                </div>
+                <h3>NOMBRE</h3>
+                <p class="evento-lugar">LUGAR</p>
+                <p class="evento-resumen">RESUMEN CORTO...</p>
+                <button 
+                    type="button" 
+                    class="btn-evento-modal"
+                    data-titulo="Círculo de Lectura y Creación Colectiva"
+                    data-fecha="28 de noviembre de 2026"
+                    data-hora="11:00 a 13:30 hrs"
+                    data-lugar="Centro Cultural Comunitario, Milpa Alta"
+                    data-descripcion="Acompáñanos en una jornada de lectura compartida, intercambio de libros y elaboración de fanzines artesanales. Entrada libre con registro previo."
+                    data-flyer="assets/img/Programa1.jpg">
+                    Ver flyer y detalles
+                </button>
+            </div>
+        </article>
+
+        <!-- Tarjeta de Evento 2 -->
+        <article class="evento-card">
+            <div class="evento-img-wrapper">
+                <img src="assets/img/Programa1.jpg" alt="Flyer">
+                <span class="evento-badge">Próximo</span>
+            </div>
+            <div class="evento-body">
+                <div class="evento-meta">
+                    <span> 28 Nov 2026</span>
+                    <span> 11:00 hrs</span>
+                </div>
+                <h3>NOMBRE</h3>
+                <p class="evento-lugar">LUGAR</p>
+                <p class="evento-resumen">RESUMEN CORTO...</p>
+                <button 
+                    type="button" 
+                    class="btn-evento-modal"
+                    data-titulo="MODAL NOMBRE"
+                    data-fecha="28 de noviembre de 2026"
+                    data-hora="11:00 a 13:30 hrs"
+                    data-lugar="LUGAR MODAL"
+                    data-descripcion="DESCRIPCION MODAL"
+                    data-flyer="assets/img/Programa1.jpg">
+                    Ver flyer y detalles
+                </button>
+            </div>
+        </article>
+
+        <!-- Tarjeta de Evento 3 -->
+        <article class="evento-card">
+            <div class="evento-img-wrapper">
+                <img src="assets/img/Programa3.jpg" alt="Flyer Muestra Cultural de Fin de Año">
+                <span class="evento-badge">Convocatoria</span>
+            </div>
+            <div class="evento-body">
+                <div class="evento-meta">
+                    <span>12 Dic 2026</span>
+                    <span> 12:00 hrs</span>
+                </div>
+                <h3>Encuentro Cultural de Fin de Año</h3>
+                <p class="evento-lugar"> Foro Abierto / Transmisión en vivo</p>
+                <p class="evento-resumen">Presentación de resultados de los talleres anuales, exposición gráfica y lectura en voz alta.</p>
+                <button 
+                    type="button" 
+                    class="btn-evento-modal"
+                    data-titulo="Encuentro Cultural de Fin de Año"
+                    data-fecha="12 de diciembre de 2026"
+                    data-hora="12:00 a 15:00 hrs"
+                    data-lugar="Foro Abierto Comunitario"
+                    data-descripcion="Celebración comunitaria con muestra de proyectos realizados durante el semestre, micrófono abierto y convivencia."
+                    data-flyer="assets/img/Programa3.jpg">
+                    Ver flyer y detalles
+                </button>
+            </div>
+        </article>
+    </section>
+</main>
+
+<!-- Ventana Modal -->
+<div id="modal-evento" class="modal-overlay" aria-hidden="true">
+    <div class="modal-contenido" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+        <button type="button" id="modal-cerrar" class="modal-cerrar" aria-label="Cerrar ventana">×</button>
+        
+        <div class="modal-grid">
+            <div class="modal-flyer-box">
+                <img id="modal-flyer-img" src="assets/img/Programa1.jpg" alt="Flyer del evento">
+            </div>
+            
+            <div class="modal-info">
+                <h2 id="modal-titulo">Título del Evento</h2>
+                <ul class="modal-detalles-lista">
+                    <li><strong>Fecha:</strong> <span id="modal-fecha">--</span></li>
+                    <li><strong>Horario:</strong> <span id="modal-hora">--</span></li>
+                    <li><strong>Sede:</strong> <span id="modal-lugar">--</span></li>
+                </ul>
+                <p id="modal-descripcion" class="modal-descripcion">Descripción completa del evento.</p>
+                
+                <div class="modal-acciones">
+                    <a id="btn-descargar-flyer" href="#" download="flyer-evento-leaa.jpg" class="btn-descargar-flyer">
+                        Descargar Flyer
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <!-- Icono SVG de hamburguesa -->
+            <img src="assets/icons/menu.svg" alt="Menú" class="menu-icon">
+            </button>
+
+
+
+            <!-- --- FOOTER --- -->
+    <footer class="footer-section">
+        <div class="footer-social">
+            <h3>¡Síguenos y conoce más de nosotros!</h3>
+            
+            <!-- Contenedor para las redes sociales -->
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                    <img src="assets/icons/instragram.svg" alt="Instagram LEAA" class="social-icon">
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                    <img src="assets/icons/facebook.svg" alt="Facebook LEAA" class="social-icon">
+                </a>
+            </div>
+
+        <div class="footer-newsletter">
+            <p>O suscríbete a nuestro <a href="newsletter.html"><strong>NewsLetter</strong></a>
+        </div>
+
+
+
+        <div class="footer-legal">
+            <p>© 2026 LEAA A.C. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="#">Aviso de Privacidad</a>
+                <span>|</span>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

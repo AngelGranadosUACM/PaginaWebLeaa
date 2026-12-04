@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programas - LEAA A.C.</title>
+<!-- Enlace unificado para todas las páginas -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--referencia a la hoja de estilos-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            
+            <!-- Contenedor del Logo y botón de menú (Hamburguesa) -->
+            <div class="navbar-brand">
+                <a href="index.html">
+                    
+                    <img src="assets/img/Logo_LEAA.jpg" alt="Logotipo LEAA A.C." class="logo-img">
+                    
+                </a>
+                
+                
+            </div>
+
+            <!-- Botones de navegación superior -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- Fondo gris oscuro cuando el menú está abierto -->
+        <div class="menu-overlay" id="menu-overlay"></div>
+        <!-- Menú lateral oculto (Hamburgesa) -->
+        <div class="side-menu" id="side-menu">
+            <!-- Botón para cerrar -->
+            <button class="close-menu" id="close-menu">X</button>
+            
+            <ul class="side-nav-links">
+                <!-- Enlaces secundarios (Siempre visibles en la hamburguesa) -->
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="privacidad.html">Aviso de Privacidad</a></li>
+                
+                <!-- Enlaces principales (Solo aparecerán aquí en celulares) -->
+                <li class="mobile-only"><a href="eventos.html">Eventos</a></li>
+                <li class="mobile-only"><a href="contacto.html">Contacto</a></li>
+                <li class="mobile-only"><a href="quienes-somos.html">¿Quiénes somos?</a></li>
+            </ul>
+        </div>
+
+    </header>
+
+
+    
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <!-- Icono SVG de hamburguesa -->
+            <img src="assets/icons/menu.svg" alt="Menú" class="menu-icon">
+            </button>
+
+
+
+            
+    <!-- CONTENIDO PRINCIPAL PROGRAMAS  -->
+    
+    <main class="programas-page">
+        
+        <!-- Cabecera de la sección -->
+        <section class="programas-header">
+            <h1>Programas que transforman</h1>
+            <p>Conoce los procesos culturales que hemos construido con la comunidad.</p>
+        </section>
+
+        <!-- Cuadrícula de Tarjetas -->
+        <section class="grid-programas">
+            
+            <!-- TARJETA 1 -->
+            <article class="card-programa">
+                <div class="card-imagen">
+                    <img src="assets/img/Programa1.jpg" alt="Saberes y oficios">
+                </div>
+                <div class="card-contenido">
+                    <h2>Saberes y oficios</h2>
+                    <p>Pequeña descripcion sobre el evento 1.</p>
+                    <a href="detelle-saberes-y-oficios.html" class="btn-secundario">Ver impacto</a>
+                </div>
+            </article>
+
+            <!-- TARJETA 2 -->
+            <article class="card-programa">
+                <div class="card-imagen">
+                    <img src="assets/img/Programa2.jpg" alt="Fomento a la lectura">
+                </div>
+                <div class="card-contenido">
+                    <h2>Fomento a la lectura</h2>
+                    <p>Pequeña descripcion sobre el evento 2.</p>
+                    <a href="detalle-fomento-a-la-lectura.html" class="btn-secundario">Ver impacto</a>
+                </div>
+            </article>
+
+            <!-- TARJETA 3 -->
+            <article class="card-programa">
+                <div class="card-imagen">
+                    <img src="assets/img/Programa3.jpg" alt="Intervencion oral">
+                </div>
+                <div class="card-contenido">
+                    <h2>Intervencion oral</h2>
+                    <p>Pequeña descripcion sobre el evento 3.</p>
+                    <a href="#" class="btn-secundario">Ver impacto</a>
+                </div>
+            </article>
+
+
+            
+        </section>
+    </main>
+    <!-- =====FIN PROGRAMAS========= -->
+
+
+
+
+
+
+
+
+
+
+
+            <!-- --- FOOTER --- -->
+    <footer class="footer-section">
+        <div class="footer-social">
+            <h3>¡Síguenos y conoce más de nosotros!</h3>
+            
+            <!-- Contenedor para las redes sociales -->
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                    <img src="assets/icons/instragram.svg" alt="Instagram LEAA" class="social-icon">
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                    <img src="assets/icons/facebook.svg" alt="Facebook LEAA" class="social-icon">
+                </a>
+            </div>
+
+        <div class="footer-newsletter">
+            <p>O suscríbete a nuestro <a href="newsletter.html"><strong>NewsLetter</strong></a>
+        </div>
+
+
+
+        <div class="footer-legal">
+            <p>© 2026 LEAA A.C. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="#">Aviso de Privacidad</a>
+                <span>|</span>
+                <a href="#">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
